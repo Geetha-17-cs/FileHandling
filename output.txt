@@ -1,0 +1,10 @@
+Enter day number (1=Monday to 7=Sunday): =========================================
+        WEEKLY SCHEDULE PLANNER         
+=========================================
+Day      : Sunday ?
+Activity : Relax
+-----------------------------------------
+Plan     : Take rest, spend time with family, enjoy hobbies and recharge yourself!
+-----------------------------------------
+Quote    : Rest when you are weary. Refresh and renew yourself, your body and your mind!
+=========================================
